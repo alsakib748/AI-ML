@@ -1,0 +1,31 @@
+product_id,product_name,category,price,cost,stock
+201,Laptop,Electronics,930.0,739.0,21
+202,Keyboard,Accessories,1171.0,332.0,88
+203,Monitor,Electronics,0.0,438.0,4
+204,Mouse,Accessories,214.0,384.0,24
+205,Headphones,Audio,1241.0,189.0,71
+206,Webcam,Accessories,811.0,688.0,83
+207,SSD,Storage,494.0,241.0,60
+208,USB Hub,Accessories,778.0,302.0,-4
+209,Desk Chair,Furniture,1450.0,794.0,110
+210,Desk Lamp,Furniture,1288.0,949.0,15
+211,Tablet,Electronics,1253.0,673.0,114
+212,Smartphone,Electronics,702.0,917.0,73
+213,Router,Networking,1179.0,855.0,76
+214,Microphone,Audio,586.0,485.0,11
+215,Speaker,Audio,1033.0,772.0,74
+216,Power Bank,Accessories,964.0,333.0,87
+217,Printer,Office,385.0,464.0,69
+218,Scanner,Office,410.0,539.0,10
+219,Graphics Tablet,Accessories,105.0,960.0,62
+220,External HDD,Storage,222.0,849.0,112
+221,Gaming Mouse,Accessories,658.0,493.0,86
+222,Mechanical Keyboard,Accessories,724.0,655.0,16
+223,Laptop Stand,Accessories,260.0,208.0,115
+224,Webcam Pro,Accessories,634.0,805.0,115
+225,Earbuds,Audio,912.0,556.0,20
+226,Smartwatch,Wearables,360.0,536.0,96
+227,Projector,Electronics,517.0,768.0,48
+228,HDMI Cable,Accessories,560.0,635.0,71
+229,Docking Station,Accessories,765.0,79.0,53
+230,Office Desk,Furniture,559.0,293.0,93
